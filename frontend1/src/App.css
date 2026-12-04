@@ -1,0 +1,412 @@
+
+/* HOMEPAGE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: honeydew;
+}
+
+#dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+#sidebar {
+    width: 250px;
+    background-color: darkslategray;
+    color: white;
+    padding: 25px 20px;
+}
+
+#sidebar h2 {
+    font-size: 32px;
+    text-align: center;
+}
+
+#sidebar h3 {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+#sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#sidebar nav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 7px;
+}
+
+#sidebar nav a:hover {
+    background-color: seagreen;
+}
+
+#mainContent {
+    flex: 1;
+    padding: 35px;
+}
+
+#topHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#topHeader h1 {
+    color: darkslategray;
+}
+
+#topHeader p {
+    color: slategray;
+}
+
+#welcomeSection {
+    background-color: mediumseagreen;
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+#welcomeSection h2 {
+    font-size: 30px;
+}
+
+#welcomeSection p {
+    line-height: 1.7;
+}
+
+#primaryButton {
+    display: inline-block;
+    background-color: white;
+    color: darkslategray;
+    padding: 13px 22px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+#primaryButton:hover {
+    background-color: palegreen;
+}
+
+#sectionTitle {
+    color: darkslategray;
+    margin-top: 35px;
+}
+
+#dashboardCards {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+#cardOne,
+#cardTwo,
+#cardThree {
+    background-color: white;
+    padding: 25px;
+    flex: 1;
+    min-width: 200px;
+    border-radius: 12px;
+    border-bottom: 5px solid seagreen;
+    box-shadow: 0 3px 12px gainsboro;
+}
+
+#dashboardCards h3 {
+    color: darkslategray;
+}
+
+#dashboardCards p {
+    color: slategray;
+    line-height: 1.6;
+}
+
+#dashboardCards a {
+    display: inline-block;
+    color: seagreen;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+#dashboardCards a:hover {
+    color: darkslategray;
+}
+
+#footer {
+    text-align: center;
+    color: slategray;
+    margin-top: 60px;
+    padding: 20px;
+}
+
+
+/* ADD EMPLOYEE */
+
+#employeeFormContainer {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px gainsboro;
+}
+
+#employeeFormContainer h2 {
+    text-align: center;
+    color: darkslategray;
+    margin-bottom: 30px;
+}
+
+#employeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#formGroup label {
+    color: darkslategray;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#formGroup input {
+    padding: 12px;
+    border: 1px solid darkseagreen;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#formGroup input:focus {
+    outline: none;
+    border-color: seagreen;
+}
+
+#submitButton {
+    background-color: seagreen;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#submitButton:hover {
+    background-color: darkslategray;
+}
+
+
+/* VIEW EMPLOYEE */
+
+#employeeListContainer {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px gainsboro;
+}
+
+#employeeListContainer h2 {
+    text-align: center;
+    color: darkslategray;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+#refreshButton {
+    background-color: seagreen;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+#refreshButton:hover {
+    background-color: darkslategray;
+}
+
+#employeeTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#employeeTable th {
+    background-color: darkslategray;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+#employeeTable td {
+    padding: 14px;
+    border-bottom: 1px solid gainsboro;
+}
+
+#employeeTable tr:nth-child(even) {
+    background-color: honeydew;
+}
+
+#employeeTable tr:hover {
+    background-color: palegreen;
+}
+
+#employeeTable button {
+    background-color: seagreen;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#employeeTable button:hover {
+    background-color: darkslategray;
+}
+
+#employeeTable a {
+    color: seagreen;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#employeeMessage {
+    color: forestgreen;
+    margin: 12px 0;
+}
+
+#employeeError {
+    color: firebrick;
+    margin: 12px 0;
+}
+
+#employeeLoading {
+    color: darkslategray;
+    text-align: center;
+    padding: 20px;
+}
+
+#emptyEmployeeMessage {
+    text-align: center;
+    color: slategray;
+    padding: 25px;
+}
+
+
+/* SEARCH EMPLOYEE */
+
+#searchEmployeeContainer {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px gainsboro;
+}
+
+#searchEmployeeContainer h2 {
+    text-align: center;
+    color: darkslategray;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+#searchForm {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+#searchForm input {
+    width: 65%;
+    padding: 13px;
+    border: 1px solid darkseagreen;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#searchForm input:focus {
+    outline: none;
+    border-color: seagreen;
+}
+
+#searchButton {
+    background-color: seagreen;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#searchButton:hover {
+    background-color: darkslategray;
+}
+
+#searchResultMessage {
+    text-align: center;
+    color: slategray;
+    padding: 20px;
+}
+
+#searchError {
+    text-align: center;
+    color: firebrick;
+    padding: 10px;
+}
+
+#searchEmployeeTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#searchEmployeeTable th {
+    background-color: darkslategray;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+#searchEmployeeTable td {
+    padding: 13px;
+    border-bottom: 1px solid gainsboro;
+}
+
+#searchEmployeeTable tr:nth-child(even) {
+    background-color: honeydew;
+}
+
+#searchEmployeeTable tr:hover {
+    background-color: palegreen;
+}
